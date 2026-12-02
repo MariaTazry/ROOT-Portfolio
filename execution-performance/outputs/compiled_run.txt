@@ -1,0 +1,4 @@
+Processing performance_benchmark.C+...
+Iterations: 1000000000
+Random number sum: 4.99996e+08
+Real time 0:00:03, CP time 3.640
