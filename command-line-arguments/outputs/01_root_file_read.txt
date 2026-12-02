@@ -1,0 +1,9 @@
+Processing command_line_arguments.C(7,12,"outputs/sample.root")...
+First number: 7
+Second number: 12
+Product: 84
+Requested file: outputs/sample.root
+ROOT file opened successfully!
+TFile**		outputs/sample.root	
+ TFile*		outputs/sample.root	
+  KEY: TH1F	test_hist;1	Test histogram
