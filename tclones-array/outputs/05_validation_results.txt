@@ -1,0 +1,18 @@
+Processing tclones_array.C...
+Warning in <TTree::Bronch>: Using split mode on a class: TVector3 with a custom Streamer
+ROOT file created successfully!
+Events written: 100
+Vector 1: X=0.186915 Y=0.95104 Z=0.545436
+Vector 2: X=0.0746261 Y=0.229219 Z=0.522971
+Vector 3: X=0.0927676 Y=0.511819 Z=0.339205
+Vector 4: X=0.793816 Y=0.00488072 Z=0.342925
+Vector 5: X=0.296411 Y=0.933765 Z=0.208253
+
+=== Validation ===
+Total events: 100
+Total vectors: 100000
+Info in <TCanvas::Print>: png file outputs/01_x_distribution.png has been created
+Info in <TCanvas::Print>: png file outputs/02_phi_distribution.png has been created
+Info in <TCanvas::Print>: png file outputs/03_cos_theta_distribution.png has been created
+Info in <TCanvas::Print>: png file outputs/04_perp2_distribution.png has been created
+All histograms saved successfully!
