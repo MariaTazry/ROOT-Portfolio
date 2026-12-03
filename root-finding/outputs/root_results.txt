@@ -1,0 +1,10 @@
+Function: cos(1+x)
+Search domain: [-5, 5]
+First root:  -2.57079632
+Second root: 0.57079633
+Third root:  3.71238899
+
+Numerical validation:
+f(root1) = 0.00000000
+f(root2) = -0.00000000
+f(root3) = 0.00000000
