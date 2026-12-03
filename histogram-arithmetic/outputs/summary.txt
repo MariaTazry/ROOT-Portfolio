@@ -1,0 +1,11 @@
+CERN ROOT - Histogram Arithmetic
+--------------------------------
+Original entries: 5000
+Second histogram entries: 5000
+Normalized bin sum: 1
+Normalized maximum: 1
+Addition entries: 10000
+Repeated addition entries: 25000
+
+Repeated addition reuses histogram 2.
+It does not create independent data.
